@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — World Cup Pulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Mono&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0f14;
+      --card: #161f29;
+      --green: #00d26a;
+      --gold: #ffd700;
+      --text: #e8edf2;
+      --muted: #6b7f91;
+      --border: #1e2d3d;
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'Outfit', sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    header {
+      border-bottom: 1px solid var(--border);
+      padding: 24px 0;
+    }
+
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-decoration: none;
+    }
+
+    .logo-icon {
+      width: 36px;
+      height: 36px;
+      background: linear-gradient(135deg, var(--green), #00a854);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+    }
+
+    .logo-text {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .logo-text span {
+      color: var(--green);
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 24px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--green); }
+    .nav-links a.active { color: var(--green); }
+
+    main {
+      padding: 60px 0 80px;
+    }
+
+    .page-header {
+      margin-bottom: 48px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .page-tag {
+      display: inline-block;
+      font-family: 'Space Mono', monospace;
+      font-size: 11px;
+      color: var(--green);
+      background: rgba(0, 210, 106, 0.08);
+      border: 1px solid rgba(0, 210, 106, 0.2);
+      padding: 4px 10px;
+      border-radius: 4px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    h1 {
+      font-size: 36px;
+      font-weight: 700;
+      line-height: 1.2;
+      margin-bottom: 12px;
+    }
+
+    .last-updated {
+      font-family: 'Space Mono', monospace;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .section {
+      margin-bottom: 40px;
+    }
+
+    h2 {
+      font-size: 20px;
+      font-weight: 600;
+      color: var(--text);
+      margin-bottom: 16px;
+      padding-left: 14px;
+      border-left: 3px solid var(--green);
+    }
+
+    p {
+      color: #a8b8c8;
+      margin-bottom: 14px;
+    }
+
+    ul {
+      list-style: none;
+      margin-bottom: 14px;
+    }
+
+    ul li {
+      color: #a8b8c8;
+      padding: 6px 0 6px 20px;
+      position: relative;
+    }
+
+    ul li::before {
+      content: '→';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-size: 13px;
+    }
+
+    .highlight-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--gold);
+      border-radius: 8px;
+      padding: 20px 24px;
+      margin-bottom: 24px;
+    }
+
+    .highlight-box p {
+      margin: 0;
+      color: #c8d8e8;
+    }
+
+    a { color: var(--green); }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 32px 0;
+      text-align: center;
+    }
+
+    footer p {
+      font-size: 13px;
+      color: var(--muted);
+      margin: 0;
+    }
+
+    footer .footer-links {
+      display: flex;
+      justify-content: center;
+      gap: 24px;
+      margin-bottom: 16px;
+      list-style: none;
+    }
+
+    footer .footer-links a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 13px;
+      transition: color 0.2s;
+    }
+
+    footer .footer-links a:hover { color: var(--green); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icon">⚽</div>
+        <span class="logo-text">World Cup <span>Pulse</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="privacy.html" class="active">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="page-header">
+      <div class="page-tag">Legal</div>
+      <h1>Privacy Policy</h1>
+      <p class="last-updated">Last updated: June 2, 2026</p>
+    </div>
+
+    <div class="highlight-box">
+      <p>World Cup Pulse is built to be simple and transparent. We collect only what we need to run the app, we never sell your data, and you can delete your account at any time.</p>
+    </div>
+
+    <div class="section">
+      <h2>1. Who We Are</h2>
+      <p>World Cup Pulse is an independent app developed by Igor Veloso, based in Belo Horizonte, Brazil. If you have any questions about this policy, contact us at <a href="mailto:support@worldcuppulse.app">support@worldcuppulse.app</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2>2. What We Collect</h2>
+      <p>We collect information you provide directly when using the app:</p>
+      <ul>
+        <li>Account information — name, email address, and password when you register</li>
+        <li>Profile data — your chosen display name and favorite team</li>
+        <li>Prediction data — your bolão picks, group membership, and scores</li>
+        <li>Device information — device type, OS version, and app version for technical support</li>
+      </ul>
+      <p>We also collect usage data automatically:</p>
+      <ul>
+        <li>App interactions — screens visited, features used, and session duration</li>
+        <li>Crash reports — anonymous error logs to help us fix bugs</li>
+        <li>Push notification status — whether you've granted permission</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>3. How We Use Your Data</h2>
+      <ul>
+        <li>To create and manage your account</li>
+        <li>To run the bolão — track picks, update rankings, and send notifications</li>
+        <li>To generate your personal World Cup Wrapped retrospective</li>
+        <li>To improve the app based on usage patterns</li>
+        <li>To send you push notifications about match results and group updates (only if you allow)</li>
+        <li>To respond to support requests</li>
+      </ul>
+    </div>
+
+    <div class="section">
+      <h2>4. Advertising</h2>
+      <p>The free version of World Cup Pulse displays ads served by Google AdMob. AdMob may use your device's advertising ID to show relevant ads. You can limit ad tracking in your device settings at any time.</p>
+      <p>Users who purchase Pulse Pro or the Remove Ads add-on will not see any ads.</p>
+    </div>
+
+    <div class="section">
+      <h2>5. Data Sharing</h2>
+      <p>We do not sell your personal data. We share data only with:</p>
+      <ul>
+        <li><strong style="color:var(--text)">Firebase (Google)</strong> — our database and authentication provider</li>
+        <li><strong style="color:var(--text)">Google AdMob</strong> — ad delivery for free users</li>
+        <li><strong style="color:var(--text)">Apple / Google</strong> — payment processing for in-app purchases</li>
+      </ul>
+      <p>All third-party providers are bound by their own privacy policies and data protection agreements.</p>
+    </div>
+
+    <div class="section">
+      <h2>6. Data Retention</h2>
+      <p>We retain your data for as long as your account is active. If you delete your account, your personal information is permanently removed within 30 days. Anonymized, aggregated statistics (such as total predictions made) may be retained for app improvement purposes.</p>
+    </div>
+
+    <div class="section">
+      <h2>7. Your Rights</h2>
+      <p>You have the right to:</p>
+      <ul>
+        <li>Access the personal data we hold about you</li>
+        <li>Request correction of inaccurate data</li>
+        <li>Request deletion of your account and all associated data</li>
+        <li>Opt out of push notifications at any time via device settings</li>
+        <li>Limit ad tracking via your device's privacy settings</li>
+      </ul>
+      <p>To exercise any of these rights, contact us at <a href="mailto:support@worldcuppulse.app">support@worldcuppulse.app</a>.</p>
+    </div>
+
+    <div class="section">
+      <h2>8. Children's Privacy</h2>
+      <p>World Cup Pulse is not directed at children under 13. We do not knowingly collect personal information from children under 13. If you believe a child has provided us with their data, please contact us and we will delete it promptly.</p>
+    </div>
+
+    <div class="section">
+      <h2>9. Security</h2>
+      <p>We use industry-standard security measures including encrypted connections (HTTPS), Firebase Authentication for account security, and regular security reviews. No system is 100% secure, but we take your data protection seriously.</p>
+    </div>
+
+    <div class="section">
+      <h2>10. Changes to This Policy</h2>
+      <p>We may update this policy from time to time. We'll notify you of significant changes via the app or email. The "Last updated" date at the top of this page reflects the most recent version.</p>
+    </div>
+
+    <div class="section">
+      <h2>11. Contact</h2>
+      <p>Questions about this policy? Reach us at <a href="mailto:support@worldcuppulse.app">support@worldcuppulse.app</a>.</p>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <ul class="footer-links">
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="faq.html">FAQ & Support</a></li>
+    </ul>
+    <p>© 2026 Igor Veloso · World Cup Pulse</p>
+  </div>
+</footer>
+
+</body>
+</html>

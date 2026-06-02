@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FAQ & Support — World Cup Pulse</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Space+Mono&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #0a0f14;
+      --card: #161f29;
+      --green: #00d26a;
+      --gold: #ffd700;
+      --text: #e8edf2;
+      --muted: #6b7f91;
+      --border: #1e2d3d;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { background: var(--bg); color: var(--text); font-family: 'Outfit', sans-serif; font-size: 16px; line-height: 1.7; min-height: 100vh; }
+    header { border-bottom: 1px solid var(--border); padding: 24px 0; }
+    .container { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    .logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+    .logo-icon { width: 36px; height: 36px; background: linear-gradient(135deg, var(--green), #00a854); border-radius: 10px; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .logo-text { font-size: 18px; font-weight: 700; color: var(--text); }
+    .logo-text span { color: var(--green); }
+    nav { display: flex; justify-content: space-between; align-items: center; }
+    .nav-links { display: flex; gap: 24px; list-style: none; }
+    .nav-links a { color: var(--muted); text-decoration: none; font-size: 14px; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--green); }
+    .nav-links a.active { color: var(--green); }
+    main { padding: 60px 0 80px; }
+    .page-header { margin-bottom: 48px; padding-bottom: 32px; border-bottom: 1px solid var(--border); }
+    .page-tag { display: inline-block; font-family: 'Space Mono', monospace; font-size: 11px; color: var(--green); background: rgba(0, 210, 106, 0.08); border: 1px solid rgba(0, 210, 106, 0.2); padding: 4px 10px; border-radius: 4px; letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 16px; }
+    h1 { font-size: 36px; font-weight: 700; line-height: 1.2; margin-bottom: 12px; }
+    .subtitle { color: #a8b8c8; font-size: 18px; }
+    .section-title { font-size: 13px; font-weight: 600; color: var(--green); text-transform: uppercase; letter-spacing: 0.1em; font-family: 'Space Mono', monospace; margin: 48px 0 20px; }
+    .faq-item { border: 1px solid var(--border); border-radius: 10px; margin-bottom: 12px; overflow: hidden; }
+    .faq-question { width: 100%; background: var(--card); border: none; color: var(--text); font-family: 'Outfit', sans-serif; font-size: 16px; font-weight: 600; text-align: left; padding: 20px 24px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; gap: 16px; transition: background 0.2s; }
+    .faq-question:hover { background: #1a2535; }
+    .faq-question.open { background: #1a2535; }
+    .faq-icon { color: var(--green); font-size: 20px; flex-shrink: 0; transition: transform 0.3s; }
+    .faq-question.open .faq-icon { transform: rotate(45deg); }
+    .faq-answer { display: none; padding: 0 24px 20px; background: var(--card); color: #a8b8c8; border-top: 1px solid var(--border); }
+    .faq-answer.open { display: block; padding-top: 16px; }
+    .faq-answer p { margin-bottom: 10px; }
+    .faq-answer p:last-child { margin-bottom: 0; }
+    .faq-answer a { color: var(--green); }
+    .contact-box { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 32px; text-align: center; margin-top: 48px; }
+    .contact-box h3 { font-size: 22px; margin-bottom: 10px; }
+    .contact-box p { color: #a8b8c8; margin-bottom: 24px; }
+    .contact-btn { display: inline-block; background: var(--green); color: #0a0f14; font-family: 'Outfit', sans-serif; font-weight: 700; font-size: 15px; padding: 14px 28px; border-radius: 8px; text-decoration: none; transition: opacity 0.2s; }
+    .contact-btn:hover { opacity: 0.85; }
+    footer { border-top: 1px solid var(--border); padding: 32px 0; text-align: center; }
+    footer p { font-size: 13px; color: var(--muted); margin: 0; }
+    footer .footer-links { display: flex; justify-content: center; gap: 24px; margin-bottom: 16px; list-style: none; }
+    footer .footer-links a { color: var(--muted); text-decoration: none; font-size: 13px; transition: color 0.2s; }
+    footer .footer-links a:hover { color: var(--green); }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <nav>
+      <a href="index.html" class="logo">
+        <div class="logo-icon">⚽</div>
+        <span class="logo-text">World Cup <span>Pulse</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="privacy.html">Privacy</a></li>
+        <li><a href="terms.html">Terms</a></li>
+        <li><a href="faq.html" class="active">FAQ</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="container">
+    <div class="page-header">
+      <div class="page-tag">Support</div>
+      <h1>FAQ & Support</h1>
+      <p class="subtitle">Answers to the most common questions about World Cup Pulse.</p>
+    </div>
+
+    <!-- GENERAL -->
+    <div class="section-title">General</div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        What is World Cup Pulse?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>World Cup Pulse is a mobile app for the 2026 FIFA World Cup. It gives you live scores, real-time stats, and a social prediction game called Bolão — where you compete with friends across every stage of the tournament.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        Is the app free?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Yes — the core app is free, including live scores and the bolão. Free users will see occasional ads. You can remove ads with a one-time purchase, or unlock the full Pulse Pro experience with a subscription.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        Which countries is the app available in?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>World Cup Pulse is available worldwide on the App Store and Google Play.</p>
+      </div>
+    </div>
+
+    <!-- BOLÃO -->
+    <div class="section-title">Bolão</div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        What is the Bolão?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>The Bolão is World Cup Pulse's social prediction game. You create a private group with friends, family, or coworkers and make predictions together across every stage of the Cup — who advances from each group, who survives each knockout round, and who wins the whole thing.</p>
+        <p>At the end of the tournament, each player gets a personalized recap of their tournament called the World Cup Wrapped.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        What's the difference between Classic Mode and Stakes Mode?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p><strong style="color:var(--text)">Classic Mode</strong> — your group sets a buy-in amount (agreed outside the app). The app tracks all the predictions and rankings. Money never passes through us.</p>
+        <p><strong style="color:var(--text)">Stakes Mode</strong> — no money involved. The group sets a social consequence instead: loser buys dinner, last place posts an embarrassing photo, winner picks the next trip. You choose from preset options or write your own.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        Can I change my picks after submitting?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>No — picks are locked as soon as the phase begins. This is by design to keep competition fair. Make sure to submit your predictions before the first game of each stage kicks off.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        How many groups can I join?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Free users can participate in up to 2 groups. Pulse Pro subscribers can join unlimited groups — perfect if you want separate bolões for work, family, and friends.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        How does scoring work?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Points increase as the tournament progresses — correctly predicting a group stage qualifier earns fewer points than nailing a semifinalist or the champion. You also earn bonus points for correctly calling the Golden Boot and Best Player before the tournament starts.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        What is the World Cup Wrapped?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>After the final, every user gets a personalized 4-screen animated retrospective of their tournament — your accuracy rate, your biggest correct call, your worst miss, and your final ranking in the group. It's designed to be shared on Instagram, WhatsApp, and social media.</p>
+        <p>Free users get a static version. Pulse Pro users get the full animated card without watermarks.</p>
+      </div>
+    </div>
+
+    <!-- PURCHASES -->
+    <div class="section-title">Purchases & Subscriptions</div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        What does Pulse Pro include?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Pulse Pro includes: no ads, unlimited group participation, animated World Cup Wrapped card (no watermark), rivalry notifications, full tournament stats history, and advanced group analytics.</p>
+        <p>Available as a monthly subscription or a one-time purchase valid through the end of the 2026 World Cup.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        What is "Remove Ads"?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Remove Ads is a one-time purchase that permanently removes all interstitial ads from the app. You keep all the free features — just without the ads. It's a good option if you don't need the full Pulse Pro features.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        How do I cancel my subscription?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Subscriptions are managed through Apple or Google, not through us. To cancel:</p>
+        <p><strong style="color:var(--text)">iPhone:</strong> Settings → Your Name → Subscriptions → World Cup Pulse → Cancel</p>
+        <p><strong style="color:var(--text)">Android:</strong> Play Store → Profile → Payments & subscriptions → Subscriptions → World Cup Pulse → Cancel</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        I bought Remove Ads but they're still showing — what do I do?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>Try using the "Restore Purchases" option in the app's settings. If that doesn't work, contact us at <a href="mailto:support@worldcuppulse.app">support@worldcuppulse.app</a> with your order confirmation and we'll sort it out quickly.</p>
+      </div>
+    </div>
+
+    <!-- ACCOUNT -->
+    <div class="section-title">Account & Data</div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        How do I delete my account?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>You can delete your account from within the app: go to Profile → Settings → Delete Account. All your personal data will be permanently removed within 30 days. This action cannot be undone.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question" onclick="toggle(this)">
+        How do I turn off push notifications?
+        <span class="faq-icon">+</span>
+      </button>
+      <div class="faq-answer">
+        <p>You can manage notification preferences inside the app (Profile → Notifications) or through your device settings. You can choose which types of notifications to receive — match updates, group ranking changes, and phase unlock alerts can each be toggled independently.</p>
+      </div>
+    </div>
+
+    <div class="contact-box">
+      <h3>Still need help?</h3>
+      <p>Can't find what you're looking for? Send us a message and we'll get back to you within 24 hours.</p>
+      <a href="mailto:support@worldcuppulse.app" class="contact-btn">Contact Support</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="container">
+    <ul class="footer-links">
+      <li><a href="privacy.html">Privacy Policy</a></li>
+      <li><a href="terms.html">Terms of Use</a></li>
+      <li><a href="faq.html">FAQ & Support</a></li>
+    </ul>
+    <p>© 2026 Igor Veloso · World Cup Pulse</p>
+  </div>
+</footer>
+
+<script>
+  function toggle(btn) {
+    const answer = btn.nextElementSibling;
+    const isOpen = btn.classList.contains('open');
+    document.querySelectorAll('.faq-question.open').forEach(q => {
+      q.classList.remove('open');
+      q.nextElementSibling.classList.remove('open');
+    });
+    if (!isOpen) {
+      btn.classList.add('open');
+      answer.classList.add('open');
+    }
+  }
+</script>
+
+</body>
+</html>
